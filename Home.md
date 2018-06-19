@@ -1,5 +1,5 @@
 
-**# INTRODUCTION**
+# INTRODUCTION
 ***
 On entend souvent parler de Business intelligence ou informatique décisionnelle, et pour la plupart des personnes, il ne s’agit que d’un terme abstrait qui ne leur évoque rien, ou qu’une infime partie de ce qu’est en réalité la BI. En effet, mettre en place de la BI au sein d’une entreprise ne consiste pas seulement à mettre en place du Data Mining, ou de l’analyse de données. Avant d’arriver à ces étapes, il est important d’analyser les besoins auxquels la solution BI doit répondre.
 
@@ -77,7 +77,7 @@ Cette quatrième fonction, la plus visible pour l'utilisateur, régit les condit
 C'est la fonction transversale qui supervise la bonne exécution de toutes les autres. Elle pilote le processus de mise à jour des données, la documentation sur les données (les méta-données), la sécurité, les sauvegardes, et la gestion 
 des incidents.
 
-**# CONCLUSION**
+# CONCLUSION
 ***
 Nous avons vu un aperçu de ce qu’était l’informatique décisionnelle, ainsi que les éléments qui compose une solution BI. Il reste évidemment énormément de choses à dire à ce sujet, mais je pense que cet article aura eu pour effet de faire comprendre au plus grand nombre ce qui se cache derrière ce terme.
 
