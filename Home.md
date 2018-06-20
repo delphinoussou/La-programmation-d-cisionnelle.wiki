@@ -81,9 +81,4 @@ des incidents.
 ***
 Nous avons vu un aperçu de ce qu’était l’informatique décisionnelle, ainsi que les éléments qui compose une solution BI. Il reste évidemment énormément de choses à dire à ce sujet, mais je pense que cet article aura eu pour effet de faire comprendre au plus grand nombre ce qui se cache derrière ce terme.
 
-Pour finir, je pense qu’il est important d’ajouter que puisque la mise en place d’une solution BI dans une organisation implique de nombreux bouleversements, il est impératif d’initialiser une conduite du changement, afin de préparer les personnes concernées aux remaniements de leurs habitudes de travail, entrainées par la solution BI. Cela se fait via la formation, en expliquant pourquoi ce changement est nécessaire dans l’entreprise, afin que tout le monde se sente impliqué, et que les personnes concernées s’investissent dans ce projet.
-
-
-
-
-![](https://www.supinfo.com/images/partners/CiscoLogo.jpg) ![](https://www.supinfo.com/images/partners/IbmLogo.jpg) ![](https://www.supinfo.com/images/partners/OracleSunLogo.jpg) ![](https://www.supinfo.com/images/partners/AppleLogo.jpg) ![](https://www.supinfo.com/images/partners/NovellLogo.jpg) ![](https://www.supinfo.com/images/partners/IntelLogo.jpg)  ![](https://www.supinfo.com/images/partners/accentureLogo.jpg) ![](https://www.supinfo.com/images/partners/SAPLogo.jpg) ![](https://www.supinfo.com/images/partners/PrometricLogo.jpg) ![](https://www.supinfo.com/images/partners/ToeicLogo.jpg) ![](https://www.supinfo.com/images/partners/MicrosoftITALogo.jpg) 
+Pour finir, je pense qu’il est important d’ajouter que puisque la mise en place d’une solution BI dans une organisation implique de nombreux bouleversements, il est impératif d’initialiser une conduite du changement, afin de préparer les personnes concernées aux remaniements de leurs habitudes de travail, entrainées par la solution BI. Cela se fait via la formation, en expliquant pourquoi ce changement est nécessaire dans l’entreprise, afin que tout le monde se sente impliqué, et que les personnes concernées s’investissent dans ce projet. 
