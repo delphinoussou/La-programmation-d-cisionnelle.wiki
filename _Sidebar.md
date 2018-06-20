@@ -1,0 +1,1 @@
+![](https://www.supinfo.com/articles/resources/213492/4316/0.png)
